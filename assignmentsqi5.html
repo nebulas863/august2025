@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Page Assignment</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            
+        } 
+        
+        /* Earn a Degree + Experience */
+
+        .Experience {
+            /* border: 1px solid green; */
+            /* height: 70vh; */
+            padding: 20px 100px;
+        }
+
+        .experience-flex {
+            display: flex;
+            gap: 60px;
+            margin-top: 10px;
+        }
+
+        .ments {
+            margin: 20px 0;
+        }
+
+        .first-child-experience {
+            padding-right: 20px;
+            /* border: thin solid green; */
+            width: 80%;
+        }
+
+        .degree-header {
+            font-size: 50px;
+            line-height: 70px;
+            font-weight: 700;
+            color: #030B5E;
+        }
+
+        .national-p {
+            font-size: 18px;
+            line-height: 30px;
+            font-weight: 500;
+            /* color: #333333; */
+            color: #2B5052;
+        }
+
+        .graduate-pic {
+            /* border: thin solid green; */
+            width: 70%;
+        }
+
+        .graduate-girl {
+            width: 100%;
+        }
+
+        /* Our Accredited Programs */
+
+        .accredited {
+            /* border: 2px solid purple; */
+            padding: 50px 100px;
+            
+        }
+        
+        .programs-h1 {
+            color: #333333;
+            /* margin-top: 10px; */
+            line-height: 57px;
+            font-weight: 500;
+            font-size: 50px;
+        }
+
+        .programs-p {
+            color: #2B5052;
+            margin-top: 15px;
+            line-height: 28px;
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        .program-flex {
+            display: flex;
+            gap: 50px;
+            margin-top: 50px;
+        }
+
+        .program-child {
+             background-color: white;
+             box-shadow: 2px 2px 10px grey;
+            /* background-color: rgb(238, 235, 235); */
+            /* background: transparent; */
+            width: 70%;
+            border-radius: 10px;
+            padding: 40px 40px;
+        }
+
+        .program-pic {
+            width: 100%;
+        }
+
+        .program-h2 {
+            color: #333333;
+            margin-top: 15px;
+            line-height: 32px;
+            font-weight: 700;
+            font-size: 20px;
+        }
+
+        .program-p {
+            color: #2B5052;
+            margin-top: 10px;
+            line-height: 32px;
+            font-weight: 500;
+            font-size: 17px;
+        }
+
+        /* Study at SQI */
+
+        .studyAtSqi {
+            /* border: thin solid green; */
+            /* margin: 0 80px; */
+            padding: 40px 100px;
+        }
+
+
+        .SQI-why {
+            font-size: 16px;
+            line-height: 28px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+
+        .SQI-title {
+            color: #333333;
+            margin-top: 8px;
+            font-size: 50px;
+            line-height: 60px;
+            font-weight: 700;
+        }
+
+        /* the grid */
+
+        .SQI-advantages {
+            /* border: thin solid pink; */
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .advantage {
+            padding: 0 10px;
+        }
+
+        .grid-h2 {
+            color: #333333;
+            font-size: 20px;
+            line-height: 24px;
+            font-weight: 700;
+        }
+
+        .grid-p {
+            font-size: 14px;
+            line-height: 28px;
+            font-weight: 500;
+        }
+
+        /* Begin your application process */
+
+        .begin-application {
+            height: 70vh;
+            background: linear-gradient(to right,rgb(4, 22, 112),rgb(6, 16, 81));
+
+            /* solution to why div: begin-appl-process is not centering to the middle */
+
+             /* border: thin solid rgba(0, 0, 0, 0); */
+             display: flex;
+             justify-content: center;
+             align-items: center;
+
+    
+        }
+
+        .begin-appl-process {
+            /* border: 2px solid red; */
+            width: 50%;
+            /* margin: 60px auto; */
+            
+        }
+
+        .button-flex {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 35px;
+            gap: 50px;
+           
+        }
+
+        .begin-h2 {
+            font-size: 50px;
+            line-height: 57px;
+            font-weight: 500;
+            color: white;
+        }
+
+        .appl-button {
+            border-radius: 35px;
+            padding: 20px 40px;
+            color: white;
+            background-color: blue;
+            font-size: 13px;
+
+        }
+
+        /*  */
+        .next {
+            border: 1px solid red;
+            height: 50vh;
+            background-color: yellow;
+        }
+
+        /* Admission is Open */
+
+        .admision-parent {
+            /* height: 80vh; */
+
+            /* use padding top and bottom instead of height.  */
+            padding-top: 70px;
+            padding-bottom: 230px;
+            /* border: 2px solid black; */
+            background-color: #06002D;
+            background: linear-gradient(to right,#06002dee,#06002da4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .admission-flex {
+            display: flex;
+            width: 80%;
+            margin: auto;
+            /* border: 2px solid green; */
+            justify-content: space-between;
+            /* margin-top: 70px; */
+        }
+
+        .adm-flex-child {
+            /* border: 1px solid red; */
+            
+        }
+
+        .adm-flex-child:nth-child(1) {
+            /* border: 1px solid slateblue; */
+            width: 55%;
+        }
+
+        .adm-flex-child:nth-child(2) {
+            /* border: 1px solid fuchsia; */
+            /* width: 40%; */
+        }
+
+        .admission-h1 {
+            font-weight: 700;
+            font-size: 50px;
+            line-height: 60px;
+            color: white;
+        }
+
+        .admission-p {
+            margin-top: 10px;
+            font-weight: 500;
+            font-size: 17px;
+            line-height: 32px;
+            color: white;
+        }
+
+        .admis-appl-btn {
+            font-weight: 700;
+            font-size: 20px;
+            line-height: 34px;
+            color: #06002D;
+            background-color: white;
+            padding: 20px;
+            box-shadow: 2px 2px 5px grey;
+        }
+
+
+        /* -- after admission open --- */
+
+        .infodetails-parent {
+            /* height: 40vh; */
+            /* use padding-block instead of height */
+
+            padding-block: 30px;
+            position: relative;
+            bottom: 100px;
+            /* border: 2px solid black; */
+            
+            background-color: white;
+            box-shadow: 2px 2px 5px grey;
+            width: 90%;
+            display: flex;
+            gap: 70px;
+            justify-content: center;
+            align-items: center;
+            
+        }
+
+        .info-flex-child {
+            /* border: 1px solid green; */
+            width: 20%;
+        }
+
+        .infodetails-h2 {
+            font-size: 16px;
+            font-weight: 700;
+            line-height: 22px;
+            color: salmon;
+        }
+
+        .infodetails-p {
+            margin-top: 10px;
+            font-size: 16px;
+            font-weight: 700;
+            line-height: 22px;
+        }
+
+        
+
+        /* Our Short Term Professional Courses */
+
+        .courses {
+            background-color: #f5f5f5d8;
+            /* height: 70vh; */
+            /* border: 4px solid black; */
+            padding: 50px 0;
+        }
+
+        .course-grid {
+            /* border: 2px solid green; */
+            margin: 30px auto;
+            width: 80%;
+            /* margin-top: 20px; */
+            display: grid;
+            gap: 50px;
+            grid-template-columns: 0.5fr 0.5fr 0.5fr;
+            
+        }
+
+        .course-grid-child {
+            width: 100%;
+            box-shadow: 2px 2px 6px grey;
+            background-color: #f5f5f5;
+            padding: 12px;
+            padding-bottom: 50px;
+        }
+
+        .course-h1 {
+            font-size: 42px;
+            line-height: 42px;
+            font-weight: 700;
+            color: #000442;
+            text-align: center;
+        }
+
+        .course-dept{
+            margin-top: 30px;
+            font-size: 18px;
+            line-height: 18px;
+            font-weight: 700;
+            color: #000442;
+            text-align: center;
+        }
+
+        .course-p{
+            margin-top: 10px;
+            margin-bottom: 15px;
+            font-size: 14px;
+            line-height: 24px;
+            font-weight: 400;
+            color: #333333;
+        }
+
+        .course-img {
+            width: 100%;
+        }
+
+        .course-btn-div {
+            width: 20%;
+            margin: auto;
+        }
+
+        /* Latest news */
+
+        .latest-div {
+            background-color: #0014f90f;
+            
+            /* border: 4px solid black; */
+            padding: 50px 0;
+        }
+
+        .course-grid {
+            /* border: 2px solid green; */
+            margin: 30px auto;
+            width: 80%;
+            /* margin-top: 20px; */
+            display: grid;
+            gap: 50px;
+            grid-template-columns: 0.5fr 0.5fr 0.5fr;
+            
+        }
+
+        .news-grid-child {
+            width: 100%;
+            /* box-shadow: 2px 2px 5px grey; */
+            box-shadow: 2px 2px 10px grey;
+            background-color: white;
+            padding: 18px;
+            padding-bottom: 50px;
+        }
+
+        .latest-flex {
+            margin: auto;
+            /* border: 2px solid blue; */
+            width: 80%;
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 0;
+        }
+
+        .Latest-news {
+            font-size: 40px;
+            line-height: 48px;
+            font-weight: 600;
+            color: #000442;
+        }
+
+        .latest-btn {
+            background-color: #111da9;
+            color: white;
+            padding: 20px 25px;
+            border-radius: 30px;
+        }
+
+        .news-date {
+            margin: 10px 0;
+            color: #F7827E;
+            font-size: 13px;
+            font-weight: 700;
+            line-height: 22px;
+        }
+
+        .news-dept{
+            margin-top: 30px;
+            font-size: 17px;
+            line-height: 25px;
+            font-weight: 600;
+            color: #000442;
+        }
+
+        .course-p{
+            margin-top: 10px;
+            margin-bottom: 15px;
+            font-size: 14px;
+            line-height: 24px;
+            font-weight: 400;
+            color: #333333;
+        }
+
+        .course-img {
+            width: 100%;
+        }
+
+        .course-btn-div {
+            width: 20%;
+            margin: auto;
+        }
+
+        /* media Queries */
+
+        @media (max-width:980px) {
+            .admission-flex {
+                flex-direction: column;
+                gap: 35px;
+            }
+
+            .adm-flex-child:nth-child(1) {
+                width: 100%;
+            }
+
+            .infodetails-parent {
+            
+                position: static;
+                width: 100%;
+
+                flex-direction: column;
+                gap: 30px;
+
+                padding: 50px auto;
+                /* display: flex; */
+                /* gap: 70px; */
+            }
+
+            .info-flex-child {
+                width: 50%;
+            }
+            
+
+            /* Our Short Term Professional Courses */
+            
+            .course-grid {
+            border: 2px solid green;
+            /* margin: 30px auto;
+            width: 80%;
+            margin-top: 20px; */
+            /* display: grid; */
+            /* gap: 50px; */
+            grid-template-columns: 1fr
+            
+        }
+
+        .course-grid-child {
+            /* width: 100%; */
+            /* box-shadow: 2px 2px 6px grey; */
+            /* background-color: #f5f5f5; */
+            padding: 12px;
+            padding-bottom: 50px;
+            padding-left: 70px;
+            padding-right: 70px;
+        }
+
+        /* Latest News */
+
+        .news-grid-child {
+            /* width: 100%; */
+            /* box-shadow: 2px 2px 5px grey; */
+            /* box-shadow: 2px 2px 10px grey;
+            background-color: white; */
+            padding: 18px;
+            padding-bottom: 50px;
+            padding-left: 70px;
+            padding-right: 70px;
+        }
+
+
+        /* Begin your application process */
+
+        .begin-application {
+            /* height: 70vh; */
+            border: 2px solid red;
+
+            
+            flex-direction: column;
+             
+    
+        } 
+
+        .begin-appl-process {
+            border: 2px solid yellow;
+            width: 80%;
+            
+        }
+
+        .button-flex {
+            /* display: flex; */
+            /* justify-content: center; */
+            align-items: flex-start;
+            margin-top: 50px;
+            gap: 40px;
+            flex-direction: column;
+           
+        }
+
+        .begin-h2 {
+            font-size: 32px;
+            line-height: 37px;
+            
+        }
+
+        /* Our Accredited Programs */
+
+        
+        .programs-h1 {
+            
+            /* margin-top: 10px; */
+            line-height: 36px;
+            font-weight: 500;
+            font-size: 32px;
+        }
+
+        .program-flex {
+            /* display: flex; */
+            flex-direction: column;
+            /* gap: 50px;
+            margin-top: 50px; */
+        }
+
+        .program-child {
+             
+            width: 100%;
+            
+        }
+
+
+        /* Study at SQI */
+
+        .SQI-title {
+            
+            font-size: 35px;
+            line-height: 42px;
+            font-weight: 700;
+        }
+
+        /* the grid */
+
+        .SQI-advantages {
+            /* border: thin solid pink; */
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .advantage {
+            padding: 0 10px;
+            width: 70%;
+            margin: auto;
+            /* border: 2px solid blue; */
+        }
+            
+        }
+
+    </style>
+</head>
+<body>
+
+    <section>
+        <!-- Earn a Degree + Experience -->
+         <div class="Experience">
+            <h1 class="degree-header">Earn a Degree + Experience</h1>
+            <div class="experience-flex">
+                <div class="first-child-experience">
+                    <p class="national-p">Earn your National Innovative Diploma (NID) in ICT and launch or advance your career with the in-demand skills to succeed in several high-growth industries. As a student in the program, you will achieve proficiency and real-life practical experience in your course of choice.</p>
+                    <br>
+                    <hr>
+                    <br>
+                    <p class="national-p">The National Innovation Diploma (NID) offered at SQI College of ICT is an approved academic program of National Board for Technical Education (NBTE) an important organ under the Nigerian Federal Ministry of Education. The National Innovation Diploma programme provides access to Technical and Vocational education in Nigeria.</p>
+
+                    <button class="appl-button ments">Admission Requirements</button>
+
+                </div>
+
+                <div class="graduate-pic">
+                    <img class="graduate-girl" src="./graduating girl.jpg" alt="">
+                </div>
+            </div>
+         </div>
+
+         <!-- Our Accredited Programs -->
+
+         <div class="accredited">
+            <h1 class="programs-h1">Our Accredited Programs</h1>
+            <p class="programs-p">Our courses are broad and deep – giving you the skills to create future technology.</p>
+            <p class="programs-p">When students complete their academic studies, they are awarded the National Innovation Diploma which is equivalent to and conforms with the standard National Diploma certificates awarded in polytechnics and mono-technics in Nigeria.</p>
+
+            <div class="program-flex">
+                <div class="program-child">
+                    <img class="program-pic" src="./g1.jpg" alt="">
+                    <h2 class="program-h2">DEPARTMENT OF COMPUTER AND SOFTWARE ENGINEERING.</h2>
+                    <p class="program-p">Web Application Development Option, Native Application Development Option, Cyber Security Option, Data Science/Analysis Option, Artificial Intelligence</p>
+                </div>
+
+                <div class="program-child">
+                    <img class="program-pic" src="./g2.jpg" alt="">
+                    <h2 class="program-h2">DEPARTMENT OF COMPUTER AND HARDWARE ENGINEERING</h2>
+                    <p class="program-p">Robotics Engineering Option, Computer Hardware Engineering Option, Network Security Systems Option, Cloud/Server Administration Option, Internet of Things Option</p>
+                </div>
+            </div>
+         </div>
+
+            <!-- why study at SQI section -->
+         <div class="studyAtSqi">
+            <h4 class="SQI-why">Why study at sqi</h4>
+            <h1 class="SQI-title">SQI Advantage</h2>
+            <div class="SQI-advantages">
+                <div class="advantage">
+                    <h2 class="grid-h2">Facilities and Lecturers</h2>
+                    <p class="grid-p">World class facilities, seasoned lecturers and certified instructors</p>
+                </div>
+                <div class="advantage">
+                    <h2 class="grid-h2">Acquire a tech skill</h2>
+                    <p class="grid-p">Acquire in-demand professional skills and certificate alongside your Diploma program</p>
+                </div>
+                <div class="advantage">
+                    <h2 class="grid-h2">Job Opportunity</h2>
+                    <p class="grid-p">78.5% of our students found secure employment within three months of graduation. Students leave from learning to getting job roles</p>
+                </div>
+                <div class="advantage">
+                    <h2 class="grid-h2">Conducive learning space</h2>
+                    <p class="grid-p">Enjoy uninterrupted learning and practical experience at our campuses.</p>
+                </div>
+                <div class="advantage">
+                    <h2 class="grid-h2">Learn the smarter and faster way</h2>
+                    <p class="grid-p">Build real world projects that greatly enhance your portfolio and gives you a competitive edge.</p>
+                </div>
+                <div class="advantage">
+                    <h2 class="grid-h2">Purely practical</h2>
+                    <p class="grid-p">This course is practical, Hands-on learning. Practice and apply knowledge faster with real-world projects you can show off.</p>
+                </div>
+            </div>
+         </div>
+
+            <!-- Begin your application process -->
+         <div class="begin-application">
+            <div class="begin-appl-process">
+                <h1 class="begin-h2">Begin your application process</h1>
+                <div class="button-flex">
+                    <button class="appl-button">Start Application</button>
+                    <button class="appl-button">Admission Requirements</button>
+                </div>
+            </div>   
+         </div>
+
+         <!--  -->
+         <div class="next">
+
+         </div>
+
+         
+            <!-- Admission is Open -->
+         <div class="admision-parent">
+
+            <div class="admission-flex">
+                <div class="adm-flex-child">
+                    <h1 class="admission-h1">Admission is Open</h1>
+                    <p class="admission-p">Begin your journey to becoming a world class professional by applying now.</p>
+                </div>
+
+                <div class="adm-flex-child">
+                    <button class="admis-appl-btn">Apply now</button>
+                </div>
+            </div>
+            
+         </div>
+
+         <div class="infodetails-parent">
+            <div class="info-flex-child">
+                <h2 class="infodetails-h2">Phone</h2>
+                <p class="infodetails-p">09062819993</p>
+            </div>
+            <div class="info-flex-child">
+                <h2 class="infodetails-h2">Address</h2>
+                <p class="infodetails-p">	Old Ilorin Road, Main Campus, Opposite Yoaco Filling Station, Yoaco, Ogbomoso.</p>
+            </div>
+            <div class="info-flex-child">
+                <h2 class="infodetails-h2">Mail</h2>
+                <p class="infodetails-p">enquiry@edu.sqi.ng</p>
+            </div>
+         </div>
+
+         <!-- Our Short Term Professional Courses -->
+
+         <div class="courses">
+            <h1 class="course-h1">Our Short Term Professional Courses</h1>
+            <div class="course-grid">
+                <div class="course-grid-child">
+                    <img class="course-img" class="course-pic" src="./software-architecture.jpg" alt="">
+                    <h2 class="course-dept">SOFTWARE ENGINEERING</h2>
+                    <p class="course-p">Software engineering is a discipline that combines engineering and computer science concepts in the development and maintenance of reliable, usable, and dependable software and at SQI…</p>
+                </div>
+                <div class="course-grid-child">
+                    <img class="course-img" src="./ui-ux.jpg" alt="">
+                    <h2 class="course-dept">UI/UX DESIGN</h2>
+                    <p class="course-p">The course focused on taking ideas and inspiration and transforming them into usable designs that make a big impression. The “UI” stands for “user interface.” The user interface is the graphical layout of an application while “UX” stands for…</p>
+                </div>
+                <div class="course-grid-child">
+                    <img class="course-img" src="./data-science-sqi.jpg" alt="">
+                    <h2 class="course-dept">DATA SCIENCE & ANALYSIS</h2>
+                    <p class="course-p">Data Science is a blend of various tools, algorithms, and machine learning principles with the goal to discover hidden patterns from the raw data. It is primarily used to make decisions and predictions making use casual analytics… </p>
+                </div>
+            </div>
+            <div class="course-btn-div">
+                <button class="appl-button">View all courses</button>
+            </div>
+            
+         </div>
+
+         <!--  -->
+         <!-- Latest News -->
+
+         <div class="latest-div">
+            <div class="latest-flex">
+                <div><h1 class="Latest-news">Latest News</h1></div>
+                <div><button class="latest-btn">Read more</button></div>
+            </div>
+            <div class="course-grid">
+                <div class="news-grid-child">
+                    <img class="course-img" class="course-pic" src="./ict students embrace.jpg" alt="">
+                    <h2 class="news-dept">Students embrace new opportunities with matriculation at SQI College of ICT</h2>
+                    <p class="news-date">May 5, 2025</p>
+                    <p class="course-p">SQI College of ICT, Ogbomoso, on Saturday, May 3, 2025, held its 6th Matriculation Ceremony for the 2024/2025 academic session. The vibrant ceremony, held at the college’s main auditorium, brought together dignitaries from the education sector, traditional rulers,...</p>
+                </div>
+                <div class="news-grid-child">
+                    <img class="course-img" src="./building the next army.jpg" alt="">
+                    <h2 class="news-dept">Build the next Army of Java Generals</h2>
+                    <p class="news-date">May 21, 2025</p>
+                    <p class="course-p">Moniepoint recently received significant seed funding, enabling them to recruit a large number of Java developers at unprecedented salaries (₦1.5m – ₦2.5m monthly). While this is great news for those developers, it has left many financial institutions—especially banks—with a shortage of capable Java developers…</p>
+                </div>
+                <div class="news-grid-child">
+                    <img class="course-img" src="./jamb subjects.jpg" alt="">
+                    <h2 class="news-dept">JAMB subject combination for 2025 admission into SQI College of ICT</h2>
+                    <p class="news-date">Feb 18, 2025</p>
+                    <p class="course-p">A common reason JAMB UTME candidates are denied admission is the wrong combination of subjects. Our goal here is to help you avoid this mistake. Specifically, this post highlights the JAMB subject combinations for JAMB subject combination for 2025 admission into SQI...</p>
+                </div>
+            
+            
+         </div>
+
+    </section>
+    
+
+</body>
+</html>
